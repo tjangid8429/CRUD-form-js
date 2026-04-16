@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./form.css">
+    
+    <title>Form</title>
+
+</head>
+<body>
+
+    <div class="form">
+        <div class="sucmsg" id="success-msg"></div>
+        
+        <h1>Informational Form </h1>
+        <form action="">
+            <div class="nammail">
+                <div class="C">
+                    <label for="name">Name</label><br>
+                    <input type="text" placeholder="Name" id="name">
+                </div>
+                <div class="email">
+                    <label for="gmail">Gmail</label><br>
+                    <input type="email" placeholder="Gmail" id="gmail">
+                </div>
+            </div>
+            <label for="subject">Subject</label><br>
+            <input type="text" placeholder="Subject" id="subject"><br>
+            <label for="message">Message</label><br>
+            <textarea name="message" placeholder="Message" id="message"></textarea>
+            <div class="subbtn">
+                <button type="button" onclick="saveData()" id="subbtn">Submit</button>
+            </div>
+            
+        </form>
+    </div>
+    <table>
+        <tr>
+            <th style="width: 13px;">S.no.</th>
+            <th style="width: 150px;">NAME</th>
+            <th style="width: 250px;">GMAIL</th>
+            <th style="width:200px;">SUBJECT</th>
+            <th style="width: 175px;">MESSAGE</th>
+            <th>ACTIONS</th>
+        </tr>
+       
+    </table>
+
+    <script src="/form.js"></script>
+</body>
+</html>

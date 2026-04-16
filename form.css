@@ -1,0 +1,137 @@
+*{
+    font-family: 'Roboto', sans-serif;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+.sucmsg{
+    
+    background-color: #4eb66a;
+    color: white;
+    padding: 5px;
+    border-radius: 7px;
+    font-size: 19px;
+    top: 60px;
+    left: 42%;
+    position:absolute;
+    display: none;
+}
+h1{
+    color: #4eb66a;
+    width: fit-content;
+    margin: auto;
+    margin-bottom: 50px;
+}
+
+ form{
+    
+    width: fit-content;
+    margin: auto;
+    padding: 10px;
+}
+.form{
+    padding-top: 110px;
+    font-width: 1300px;
+    margin: auto;
+    margin-bottom: 50px;
+}
+.form label{
+    font-weight: 300;
+    font-size: 18px;
+    
+}
+.form input{
+    margin-top: 7px;
+    margin-bottom: 20px;
+    padding: 8px 11px;
+    font-size: 18px;
+    font-weight: 300;
+    width: 470px;
+    border-radius: 3px;
+    border: 1px solid #8fc890;
+}
+.form textarea{
+    /* margin-top: 7px; */
+    /* margin-bottom: 20px; */
+    padding: 8px 11px;
+    font-size: 16px;
+    font-weight: 400;
+    width: 965px;
+    /* height: 204px; */
+    border-radius: 3px;
+    border: 1px solid #8fc890;
+}
+.name input{
+    margin-right: 25px;
+}
+.nammail input{
+    width: 470px;
+    border-radius: 3px;
+    border: 1px solid #8fc890;
+}
+
+.nammail{
+    display: flex;
+    gap: 25px;
+}
+.subbtn{
+    display: flex;
+    justify-content: right;
+}
+.subbtn button{
+    background-color: #5dad71;
+    /* outline: none; */
+    border-radius: 5px;
+    padding: 12px 17px;
+    color: white;
+    font-size: 20px;
+    border: none;
+    cursor: pointer;
+}
+.subbtn button:hover{
+    background-color: #458656;
+    
+}
+
+table, th, td {
+  border: 1px solid black;
+  border-collapse: collapse;
+  padding: 2px;
+  margin: auto;
+  /* width: 1300px; */
+  margin-bottom: 100px;
+}
+tr :first-child{
+    /* width: 13px; */
+}
+.delete-btn {
+  background-color: crimson;
+  color: white;
+  padding: 5px 25px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  width: px;
+}
+
+.delete-btn:hover {
+  background-color: darkred;
+}
+
+.edit-btn{
+    background-color: rgb(20, 220, 33);
+    color: white;
+    padding: 5px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.edit-btn:hover {
+  background-color: rgb(4, 143, 16);
+}
+
+
+
+
